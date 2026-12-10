@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "study_status": "uncollected",
+  "ethics_approved": false,
+  "ethics_reference": null,
+  "protocol_locked": false,
+  "protocol_version": null,
+  "project": null,
+  "target_per_group": null,
+  "opportunity_ids": [],
+  "allow_public_aggregate": false,
+  "analysis_population": "ITT",
+  "primary_contrast": "VBT-PBT",
+  "alpha": 0.05
+}

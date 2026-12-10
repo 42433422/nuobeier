@@ -1,0 +1,5 @@
+local-input/
+local-output/
+config.local.json
+__pycache__/
+.venv/
